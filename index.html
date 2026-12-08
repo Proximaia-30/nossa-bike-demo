@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nossa Bike | Bicicletas e scooters elétricas em Rocha Miranda, RJ</title>
+<meta name="description" content="Nossa Bike: bicicletas e scooters elétricas, entrega sem taxa no RJ e financiamento em até 21x. Av. dos Italianos 633, Rocha Miranda.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nossa Bike | Movimento inteligente">
+<meta property="og:description" content="Scooters e bikes elétricas com entrega sem taxa no RJ. Veja os modelos.">
+<meta property="og:image" content="https://proximaia-30.github.io/nossa-bike-demo/w/og.jpg">
+<meta property="og:url" content="https://proximaia-30.github.io/nossa-bike-demo/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a0f47">
+<link rel="icon" href="w/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;1,800&family=Archivo+Black&display=swap" rel="stylesheet">
+<style>
+:root{--roxo:#2a0f47;--roxo2:#4b1d7a;--roxo3:#6b2fa8;--amarelo:#ffc20e;--branco:#fff;--tinta:#150626}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--tinta);color:#fff;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:'Archivo Black',Archivo,sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.01em}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 22px;background:linear-gradient(#150626ee,#15062600);backdrop-filter:blur(6px)}
+nav img{height:44px;width:auto}
+nav .links{display:flex;gap:26px;font-weight:600;font-size:14px}
+nav .links a:hover{color:var(--amarelo)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amarelo);color:var(--tinta);font-weight:800;padding:14px 22px;border-radius:999px;border:0;cursor:pointer;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px #ffc20e55}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #ffffff55}
+@media(max-width:760px){nav .links{display:none}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:grid;align-items:center;padding:110px 0 60px;background:radial-gradient(1200px 600px at 75% 40%,#6b2fa8 0%,#2a0f47 55%,#150626 100%);overflow:hidden}
+.hero .bolt{position:absolute;right:-6%;top:-10%;width:60%;opacity:.12;animation:float 9s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(24px) rotate(2deg)}}
+.hero .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:center}
+.hero .logo{width:min(330px,100%);animation:in 1s .1s both cubic-bezier(.2,.8,.2,1)}
+.hero h1{font-size:clamp(34px,5.2vw,64px);margin:22px 0 14px;animation:in 1s .3s both cubic-bezier(.2,.8,.2,1)}
+.hero h1 em{font-style:normal;color:var(--amarelo)}
+.hero p{max-width:480px;color:#e6d9f5;font-size:18px;line-height:1.5;animation:in 1s .45s both cubic-bezier(.2,.8,.2,1)}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;animation:in 1s .6s both cubic-bezier(.2,.8,.2,1)}
+.hero .veic{position:relative;animation:slide 1.4s .2s both cubic-bezier(.2,.8,.2,1)}
+.hero .veic img{width:100%;height:auto;border-radius:28px;box-shadow:0 30px 80px #0009,0 0 0 1px #ffffff18;animation:bob 5s 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@keyframes slide{from{opacity:0;transform:translateX(18vw)}to{opacity:1;transform:none}}
+@keyframes in{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.hero .logo{width:min(380px,86%)}}
+/* faixa */
+.faixa{background:var(--amarelo);color:var(--tinta);overflow:hidden;white-space:nowrap;padding:14px 0;font-family:'Archivo Black';font-size:18px}
+.faixa div{display:inline-block;animation:marq 28s linear infinite}
+.faixa span{margin:0 26px}
+@keyframes marq{to{transform:translateX(-50%)}}
+/* modelos pinned */
+@media(max-width:700px){.vehicle{height:auto!important;width:84vw;top:calc(50% - 70px)}}
+.modelos{position:relative;height:420vh;background:linear-gradient(#150626,#2a0f47 50%,#150626)}
+.stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;align-items:center}
+.stage .titulo{position:absolute;top:84px;left:22px;font-size:13px;letter-spacing:.2em;font-weight:800;color:var(--amarelo);text-transform:uppercase}
+.vehicle{position:absolute;left:50%;top:calc(50% - 40px);height:min(44vh,400px);aspect-ratio:16/10;max-width:88vw;transform:translate(-50%,-50%);will-change:transform}
+.vehicle img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:28px;box-shadow:0 30px 80px #0009,0 0 0 1px #ffffff18}
+.vehicle .sizer{display:none}
+.info{z-index:3;position:absolute;left:0;right:0;bottom:7vh;padding:0 22px}
+.info .box{max-width:1180px;margin:0 auto;display:flex;gap:24px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.info h2{font-size:clamp(34px,6vw,76px)}
+.info h2 small{display:block;font-family:Archivo;font-weight:800;font-size:14px;letter-spacing:.18em;color:var(--amarelo);margin-bottom:6px}
+.info ul{list-style:none;display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.info li{border:1px solid #ffffff44;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600}
+.info .col{transition:opacity .3s}
+.dots{position:absolute;right:22px;top:50%;display:flex;flex-direction:column;gap:10px;transform:translateY(-50%)}
+.dots i{width:10px;height:10px;border-radius:50%;background:#ffffff40;transition:.3s}
+.dots i.on{background:var(--amarelo);transform:scale(1.4)}
+.sob{font-size:13px;color:#d8c6ee;margin-top:8px}
+/* diferenciais */
+section.pad{padding:110px 0}
+.sec-t{font-size:clamp(30px,4.6vw,56px);margin-bottom:46px;max-width:760px}
+.sec-t em{font-style:normal;color:var(--amarelo)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:linear-gradient(160deg,#4b1d7a,#2a0f47);border:1px solid #ffffff1f;border-radius:22px;padding:28px 22px;min-height:210px;transition:transform .3s}
+.card:hover{transform:translateY(-6px)}
+.card b{display:block;font-family:'Archivo Black';font-size:44px;color:var(--amarelo);line-height:1}
+.card h3{font-size:20px;margin:14px 0 8px}
+.card p{color:#dccdf0;line-height:1.45;font-size:15px}
+@media(max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}}
+/* clientes */
+.clientes{background:var(--roxo)}
+.mason{columns:3;column-gap:14px}
+.mason figure{break-inside:avoid;margin-bottom:14px;border-radius:20px;overflow:hidden;position:relative}
+.mason img{width:100%;transition:transform .6s}
+.mason figure:hover img{transform:scale(1.05)}
+.mason figcaption{position:absolute;left:12px;bottom:12px;background:var(--amarelo);color:var(--tinta);font-weight:800;font-size:12px;padding:6px 10px;border-radius:999px}
+@media(max-width:760px){.mason{columns:2}}
+/* loja */
+.loja .grid{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.loja .painel{background:linear-gradient(160deg,#4b1d7a,#2a0f47);border-radius:26px;padding:34px;border:1px solid #ffffff22}
+.loja dl{display:grid;gap:18px;margin:26px 0}
+.loja dt{font-size:12px;letter-spacing:.18em;color:var(--amarelo);font-weight:800;text-transform:uppercase}
+.loja dd{font-size:19px;margin-top:4px}
+.loja .big{font-family:'Archivo Black';font-size:clamp(30px,5vw,60px);line-height:1}
+@media(max-width:860px){.loja .grid{grid-template-columns:1fr}}
+footer{padding:34px 0 90px;border-top:1px solid #ffffff1a;color:#cdb9e6;font-size:14px}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer img{height:40px}
+.ico{display:flex;gap:12px}
+.ico a{width:44px;height:44px;border-radius:50%;background:#ffffff14;display:grid;place-items:center}
+.ico svg{width:22px;height:22px;fill:#fff}
+.ico a:hover{background:var(--amarelo)}.ico a:hover svg{fill:var(--tinta)}
+.wa-fixo{position:fixed;right:16px;bottom:16px;z-index:60;background:#25d366;color:#06240f;border-radius:999px;padding:14px 20px;font-weight:800;display:flex;gap:8px;align-items:center;box-shadow:0 10px 30px #0006}
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rv.on{opacity:1;transform:none}
+/* cookie */
+#ck{position:fixed;left:14px;bottom:14px;right:14px;max-width:360px;font-size:13px;background:#fff;color:#150626;border-radius:16px;padding:16px;z-index:80;display:none;font-size:14px;line-height:1.4;box-shadow:0 20px 50px #0008}
+#ck button{margin-top:10px;background:var(--roxo2);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:700;cursor:pointer}
+@media(max-width:600px){#ck{bottom:76px}}
+/* demo tag */
+.demo{font-size:13px;color:#cdb9e6}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.modelos{height:auto}.stage{position:static;height:auto;display:block;padding:100px 0}.vehicle{position:relative;left:auto;top:auto;transform:none;margin:0 auto 20px}.info{position:static}}
+</style>
+</head>
+<body>
+<nav>
+  <a href="#topo" aria-label="Nossa Bike"><img src="w/logo.svg" alt="Nossa Bike, Movimento Inteligente"></a>
+  <div class="links"><a href="#modelos">Modelos</a><a href="#diferenciais">Por que a Nossa Bike</a><a href="#clientes">Clientes</a><a href="#loja">Loja</a></div>
+  <a class="btn" href="https://wa.me/5521983994723?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nossa%20Bike%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<header class="hero" id="topo">
+  <svg class="bolt" viewBox="0 0 100 160" aria-hidden="true"><path fill="#ffc20e" d="M58 0 8 92h30L24 160 92 58H60z"/></svg>
+  <div class="wrap grid">
+    <div>
+      <img class="logo" src="w/logo.svg" alt="Nossa Bike, Movimento Inteligente">
+      <h1>Bikes e scooters elétricas <em>para todo o RJ.</em></h1>
+      <p>Para todos os estilos de vida. Entregamos sem taxa no RJ e parcelamos em até 21x.</p>
+      <div class="cta">
+        <a class="btn" href="#modelos">Ver modelos</a>
+        <a class="btn ghost" href="https://wa.me/5521983994723?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nossa%20Bike%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+    <div class="veic"><img src="w/agmax-34.webp" alt="Scooter elétrica AG MAX" width="1200" height="896" fetchpriority="high"></div>
+  </div>
+</header>
+
+<div class="faixa" aria-hidden="true"><div><span>ENTREGA SEM TAXA NO RJ</span><span>⚡</span><span>PARCELAMOS EM ATÉ 21X</span><span>⚡</span><span>FINANCIAMOS</span><span>⚡</span><span>MOVIMENTO INTELIGENTE</span><span>⚡</span><span>ENTREGA SEM TAXA NO RJ</span><span>⚡</span><span>PARCELAMOS EM ATÉ 21X</span><span>⚡</span><span>FINANCIAMOS</span><span>⚡</span><span>MOVIMENTO INTELIGENTE</span><span>⚡</span></div></div>
+
+<section class="modelos" id="modelos" aria-label="Modelos">
+  <div class="stage">
+    <div class="titulo">Modelos em destaque</div>
+    <div class="vehicle" id="veh">
+      <img class="sizer" src="w/agmax-34.webp" alt="" aria-hidden="true" style="position:relative;">
+      <img id="vA" src="w/agmax-34.webp" alt="Modelo em ângulo frontal" loading="lazy">
+      <img id="vB" src="w/agmax-lado.webp" alt="Modelo de lado" loading="lazy" style="opacity:0">
+    </div>
+    <div class="dots"><i class="on"></i><i></i><i></i></div>
+    <div class="info"><div class="box">
+      <div class="col" id="col">
+        <h2><small id="mTag">MODELO 1 DE 3</small><span id="mName">AG MAX</span></h2>
+        <ul id="mSpec"></ul>
+        <p class="sob">Valor sob consulta.</p>
+      </div>
+      <a class="btn" id="mBtn" href="#" target="_blank" rel="noopener">Perguntar no WhatsApp</a>
+    </div></div>
+  </div>
+</section>
+
+<section class="pad" id="diferenciais">
+  <div class="wrap">
+    <h2 class="sec-t rv">Mais que vender. A <em>Nossa Bike</em> acompanha você.</h2>
+    <div class="cards">
+      <div class="card rv"><b>21x</b><h3>Parcelamento</h3><p>Parcelamos em até 21x.</p></div>
+      <div class="card rv"><b>RJ</b><h3>Entrega sem taxa</h3><p>Entregamos sem taxa em todo o RJ.</p></div>
+      <div class="card rv"><b>🔧</b><h3>Manutenção em dia</h3><p>Manutenção preventiva e corretiva, peças e acessórios.</p></div>
+      <div class="card rv"><b>⚡</b><h3>Para todo estilo</h3><p>Bikes e scooters elétricas para o seu dia a dia.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad clientes" id="clientes">
+  <div class="wrap">
+    <h2 class="sec-t rv">Clientes que já saíram <em>com a bike.</em></h2>
+    <div class="mason">
+      <figure class="rv"><img loading="lazy" src="w/cliente-26.webp" alt="Cliente na entrega da bike elétrica"><figcaption>#+1 ENTREGA</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="w/cliente-27.webp" alt="Clientes com a moto elétrica"><figcaption>#+1 ENTREGA</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="w/cliente-28.webp" alt="Clientes com a scooter elétrica"><figcaption>#+1 ENTREGA</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="w/cliente-29.webp" alt="Cliente na loja com a bike"><figcaption>#+1 ENTREGA</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="w/cliente-31.webp" alt="Cliente com a bike elétrica"><figcaption>#+1 ENTREGA</figcaption></figure>
+      <figure class="rv"><img loading="lazy" src="w/cliente-33.webp" alt="Casal na entrega da scooter"><figcaption>#+1 ENTREGA</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="pad loja" id="loja">
+  <div class="wrap grid">
+    <div class="rv"><h2 class="big">Venha conhecer a loja.</h2></div>
+    <div class="painel rv">
+      <dl>
+        <div><dt>Endereço</dt><dd>Av. dos Italianos 633, Rocha Miranda, Rio de Janeiro</dd></div>
+        <div><dt>WhatsApp</dt><dd>(21) 98399-4723</dd></div>
+        <div><dt>Instagram</dt><dd>@nossabikerj</dd></div>
+      </dl>
+      <a class="btn" href="https://wa.me/5521983994723?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nossa%20Bike%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <img src="w/logo.svg" alt="Nossa Bike">
+    <div class="ico">
+      <a href="https://www.instagram.com/nossabikerj/" target="_blank" rel="noopener" aria-label="Instagram da Nossa Bike"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.2 5.8a1 1 0 1 1-1 1 1 1 0 0 1 1-1z"/></svg></a>
+      <a href="https://wa.me/5521983994723" target="_blank" rel="noopener" aria-label="WhatsApp da Nossa Bike"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.2 14.8l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3 3.5c-.3 0-.7.1-1 .5s-1 1-1 2.5 1 2.8 1.2 3c.1.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4s.3-1.300.2-1.400-.3-.2-.6-.4l-1.800-.9c-.3-.1-.5-.1-.7.1l-.8 1c-.1.2-.3.2-.6.1a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.2-.4.600-1.200.1-.2 0-.4 0-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4z"/></svg></a>
+    </div>
+    <div class="demo">Demo feita pela Próxima IA</div>
+  </div>
+</footer>
+
+<a class="wa-fixo" href="https://wa.me/5521983994723?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Nossa%20Bike%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">WhatsApp</a>
+
+<div id="ck" role="dialog" aria-label="Aviso de cookies">Usamos cookies essenciais para o site funcionar e medir o uso de forma simples. Ao continuar, você concorda.<br><button id="ckb">Entendi</button></div>
+
+<script>
+const M=[
+ {n:'AG MAX',a:'w/agmax-34.webp',b:'w/agmax-lado.webp',s:['1000W','Capacidade de 180 kg']},
+ {n:'TANK Geração 02',a:'w/tank-34.webp',b:'w/tank-lado.webp',s:['1000W','Bluetooth e caixas de som']},
+ {n:'STREET PLUS',a:'w/street-34.webp',b:'w/street-lado.webp',s:['800W','Bateria lítio 48V 20Ah','Autonomia até 40 km']}
+];
+const wa=n=>'https://wa.me/5521983994723?text='+encodeURIComponent('Olá, vim pelo site da Nossa Bike e quero saber mais sobre o modelo '+n+'.');
+const sec=document.getElementById('modelos'),veh=document.getElementById('veh'),vA=document.getElementById('vA'),vB=document.getElementById('vB');
+const nm=document.getElementById('mName'),tg=document.getElementById('mTag'),sp=document.getElementById('mSpec'),bt=document.getElementById('mBtn'),dots=[...document.querySelectorAll('.dots i')],col=document.getElementById('col');
+let cur=-1;
+M.forEach(m=>{[m.a,m.b].forEach(u=>{const i=new Image();i.src=u})});
+function setModel(i){
+  if(i===cur)return;cur=i;const m=M[i];
+  nm.textContent=m.n;tg.textContent='MODELO '+(i+1)+' DE '+M.length;
+  sp.innerHTML=m.s.map(x=>'<li>'+x+'</li>').join('');bt.href=wa(m.n);
+  vA.src=m.a;vB.src=m.b;vA.alt=m.n+' em ângulo frontal';vB.alt=m.n+' de lado';
+  dots.forEach((d,k)=>d.classList.toggle('on',k===i));
+}
+const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+function tick(){
+  const r=sec.getBoundingClientRect(),h=sec.offsetHeight-innerHeight;
+  let p=Math.min(1,Math.max(0,-r.top/h));
+  const seg=p*M.length,i=Math.min(M.length-1,Math.floor(seg)),t=seg-i;
+  setModel(i);
+  const W=innerWidth*.9;let x=0,oB=0,oA=1,op=1;
+  if(t<.22){x=W*(1-ease(t/.22));op=Math.min(1,t/.12)}
+  else if(t>.82){x=-W*ease((t-.82)/.18);op=1-(t-.82)/.18*.6}
+  const c=Math.min(1,Math.max(0,(t-.42)/.2));oB=c;oA=1-c;
+  veh.style.transform='translate(calc(-50% + '+x+'px),-50%)';veh.style.opacity=op;
+  vA.style.opacity=oA;vB.style.opacity=oB;
+  col.style.opacity=(t<.1||t>.9)?.2:1;
+}
+if(matchMedia('(prefers-reduced-motion:no-preference)').matches){addEventListener('scroll',()=>requestAnimationFrame(tick),{passive:true});addEventListener('resize',tick);tick()}else{setModel(0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach((e,k)=>{e.style.transitionDelay=(k%4)*90+'ms';io.observe(e)});
+const ck=document.getElementById('ck');if(!localStorage.getItem('nb_ck')){setTimeout(()=>ck.style.display='block',900)}
+document.getElementById('ckb').onclick=()=>{localStorage.setItem('nb_ck','1');ck.style.display='none'};
+</script>
+</body>
+</html>
